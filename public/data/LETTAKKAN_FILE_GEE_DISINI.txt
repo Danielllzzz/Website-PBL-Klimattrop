@@ -1,0 +1,18 @@
+# Data peta & statistik PCI Pulau Jawa (ekspor GEE v2)
+#
+# SUDAH TERPASANG (dari 45 GeoTIFF asli GEE):
+#   data/tahunan/PCI_Pulau_Jawa_1981..2025.tif  -> raster PCI tahunan (Peta Interaktif)
+#   pci_pulau_jawa_timeseries.csv               -> statistik tahunan Pulau Jawa
+#   pci_per_provinsi_timeseries.csv             -> statistik tahunan per provinsi
+#   pci_ringkasan_provinsi.csv                  -> ringkasan 45 tahun per provinsi
+#
+#   Ketiga CSV di atas DIBANGKITKAN OTOMATIS dari GeoTIFF oleh:
+#       npm run build:data
+#   (scripts/buildDataFromTiffs.mjs — rata-rata piksel per tahun,
+#    zonal per provinsi memakai poligon batas representatif)
+#
+# MASIH PERLU DILETAKKAN DI FOLDER INI (opsional, bila tersedia ekspornya):
+#   batas_provinsi_jawa.geojson
+#
+#   Selama GeoJSON belum ada, batas provinsi memakai poligon representatif;
+#   statistik & raster sudah memakai data asli GEE.

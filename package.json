@@ -1,0 +1,30 @@
+{
+  "name": "web-pci-pulau-jawa",
+  "private": true,
+  "version": "1.0.0",
+  "type": "module",
+  "description": "Dashboard WebGIS PBL — Analisis Spatiotemporal PCI Pulau Jawa 1981–2025 (CHIRPS Daily + GEE)",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview",
+    "build:data": "node scripts/buildDataFromTiffs.mjs"
+  },
+  "dependencies": {
+    "geotiff": "^3.0.5",
+    "leaflet": "^1.9.4",
+    "lucide-react": "^0.454.0",
+    "papaparse": "^5.4.1",
+    "react": "^18.3.1",
+    "react-dom": "^18.3.1",
+    "react-leaflet": "^4.2.1",
+    "recharts": "^2.12.7"
+  },
+  "devDependencies": {
+    "@vitejs/plugin-react": "^4.3.3",
+    "autoprefixer": "^10.4.20",
+    "postcss": "^8.4.47",
+    "tailwindcss": "^3.4.14",
+    "vite": "^5.4.10"
+  }
+}

@@ -1,0 +1,271 @@
+year,provinsi,pci_mean,pci_min,pci_max,pci_std,kategori
+1981,Banten,9.503,8.823,11.027,0.49,Seragam
+1981,DKI Jakarta,12.667,9.924,16.843,1.736,Sedang
+1981,Jawa Barat,9.983,8.604,13.9,1.064,Seragam
+1981,Jawa Tengah,10.527,8.796,17.259,1.116,Sedang
+1981,DI Yogyakarta,11.354,10.631,12.097,0.309,Sedang
+1981,Jawa Timur,12.11,9.831,14.73,0.736,Sedang
+1982,Banten,12.048,9.912,14.929,1.325,Sedang
+1982,DKI Jakarta,15.094,11.718,19.556,2.167,Tidak Teratur
+1982,Jawa Barat,13.328,9.611,20.112,2.835,Sedang
+1982,Jawa Tengah,16.937,14.453,23.356,1.509,Tidak Teratur
+1982,DI Yogyakarta,18.798,17.548,20.401,0.669,Tidak Teratur
+1982,Jawa Timur,17.364,13.965,20.804,1.24,Tidak Teratur
+1983,Banten,10.75,9.904,12.282,0.318,Sedang
+1983,DKI Jakarta,11.874,10.768,14.498,0.754,Sedang
+1983,Jawa Barat,11.379,9.796,14.413,0.738,Sedang
+1983,Jawa Tengah,12.56,11.721,15.02,0.458,Sedang
+1983,DI Yogyakarta,12.863,12.362,13.41,0.236,Sedang
+1983,Jawa Timur,12.716,11.309,14.443,0.447,Sedang
+1984,Banten,9.215,8.503,9.909,0.325,Seragam
+1984,DKI Jakarta,11.077,9.304,14.08,1.088,Sedang
+1984,Jawa Barat,9.936,8.962,11.967,0.637,Seragam
+1984,Jawa Tengah,11.313,9.34,17.438,1.071,Sedang
+1984,DI Yogyakarta,12.363,11.696,13.423,0.351,Sedang
+1984,Jawa Timur,12.68,9.892,16.194,1.108,Sedang
+1985,Banten,8.938,8.502,9.635,0.194,Seragam
+1985,DKI Jakarta,9.793,9.092,11.475,0.511,Seragam
+1985,Jawa Barat,9.795,8.521,13.078,0.988,Seragam
+1985,Jawa Tengah,10.861,9.599,13.651,0.753,Sedang
+1985,DI Yogyakarta,12.073,11.541,12.974,0.341,Sedang
+1985,Jawa Timur,12.482,9.638,16.949,1.174,Sedang
+1986,Banten,9.729,8.824,10.907,0.496,Seragam
+1986,DKI Jakarta,11.315,9.377,14.577,1.309,Sedang
+1986,Jawa Barat,10.149,8.683,13.326,0.925,Sedang
+1986,Jawa Tengah,11.726,9.401,17.16,1.268,Sedang
+1986,DI Yogyakarta,13.488,12.294,14.197,0.432,Sedang
+1986,Jawa Timur,12.658,9.974,15.304,0.952,Sedang
+1987,Banten,11.004,9.48,13.774,1.009,Sedang
+1987,DKI Jakarta,13.868,10.702,18.358,1.997,Sedang
+1987,Jawa Barat,12.048,9.057,18.424,2.248,Sedang
+1987,Jawa Tengah,17.142,13.591,23.235,1.769,Tidak Teratur
+1987,DI Yogyakarta,20.17,18.571,22.487,0.828,Sangat Tidak Teratur
+1987,Jawa Timur,16.568,12.553,20.958,1.327,Tidak Teratur
+1988,Banten,10.391,9.536,11.911,0.528,Sedang
+1988,DKI Jakarta,12.264,10.263,15.96,1.361,Sedang
+1988,Jawa Barat,11.602,9.595,15.87,1.387,Sedang
+1988,Jawa Tengah,12.551,10.912,17.254,0.852,Sedang
+1988,DI Yogyakarta,13.491,12.449,14.301,0.434,Sedang
+1988,Jawa Timur,12.374,9.854,14.72,0.706,Sedang
+1989,Banten,10.403,9.161,12.381,0.698,Sedang
+1989,DKI Jakarta,12.089,10.259,14.953,1.228,Sedang
+1989,Jawa Barat,10.181,8.832,12.79,0.606,Sedang
+1989,Jawa Tengah,10.958,9.373,17.267,1.268,Sedang
+1989,DI Yogyakarta,11.078,10.347,12.074,0.425,Sedang
+1989,Jawa Timur,11.005,9.102,15.581,0.89,Sedang
+1990,Banten,10.6,9.096,12.473,0.572,Sedang
+1990,DKI Jakarta,12.978,10.707,16.6,1.356,Sedang
+1990,Jawa Barat,11.505,9.408,15.097,1.023,Sedang
+1990,Jawa Tengah,13.246,10.377,20.215,1.695,Sedang
+1990,DI Yogyakarta,14.394,13.37,16.045,0.608,Sedang
+1990,Jawa Timur,15.709,12.101,24.169,1.962,Tidak Teratur
+1991,Banten,13.94,12.557,15.306,0.66,Sedang
+1991,DKI Jakarta,15.524,13.583,18.794,1.232,Tidak Teratur
+1991,Jawa Barat,14.271,11.851,17.69,0.982,Sedang
+1991,Jawa Tengah,15.142,12.753,19.206,0.995,Tidak Teratur
+1991,DI Yogyakarta,15.839,15.131,17.169,0.477,Tidak Teratur
+1991,Jawa Timur,14.808,11.687,20.613,1.142,Sedang
+1992,Banten,10.043,9.487,11.104,0.269,Sedang
+1992,DKI Jakarta,10.59,9.568,12.052,0.624,Sedang
+1992,Jawa Barat,10.216,9.386,12.775,0.472,Sedang
+1992,Jawa Tengah,10.725,9.896,14.892,0.57,Sedang
+1992,DI Yogyakarta,10.957,10.51,11.622,0.263,Sedang
+1992,Jawa Timur,12.083,10.241,15.31,0.814,Sedang
+1993,Banten,9.981,9.165,11.091,0.463,Seragam
+1993,DKI Jakarta,11.605,10.03,15.793,1.161,Sedang
+1993,Jawa Barat,10.979,9.245,13.15,0.767,Sedang
+1993,Jawa Tengah,11.88,10.407,16.836,0.882,Sedang
+1993,DI Yogyakarta,12.267,11.59,13.234,0.354,Sedang
+1993,Jawa Timur,12.78,10.184,17.4,0.939,Sedang
+1994,Banten,13.12,11.408,16.835,1.215,Sedang
+1994,DKI Jakarta,15.662,12.92,18.587,1.464,Tidak Teratur
+1994,Jawa Barat,14.42,11.021,19.194,1.951,Sedang
+1994,Jawa Tengah,16.77,14.348,20.886,1.307,Tidak Teratur
+1994,DI Yogyakarta,20.098,17.513,21.686,0.881,Sangat Tidak Teratur
+1994,Jawa Timur,16.938,12.97,22.899,1.326,Tidak Teratur
+1995,Banten,10.021,9.076,11.143,0.314,Sedang
+1995,DKI Jakarta,10.91,10.102,13.084,0.608,Sedang
+1995,Jawa Barat,10.564,9.43,14.726,0.759,Sedang
+1995,Jawa Tengah,11.523,10.297,15.7,0.969,Sedang
+1995,DI Yogyakarta,12.426,11.738,13.429,0.398,Sedang
+1995,Jawa Timur,13.126,10.789,16.56,0.931,Sedang
+1996,Banten,11.025,9.97,12.653,0.395,Sedang
+1996,DKI Jakarta,13.384,12.039,16.398,1.009,Sedang
+1996,Jawa Barat,13.212,10.404,20.235,1.761,Sedang
+1996,Jawa Tengah,12.989,11.333,19.729,1.229,Sedang
+1996,DI Yogyakarta,12.979,12.318,13.544,0.317,Sedang
+1996,Jawa Timur,13.496,11.182,16.449,1.035,Sedang
+1997,Banten,15.983,13.601,20.647,1.398,Tidak Teratur
+1997,DKI Jakarta,20.521,16.229,26.186,2.75,Sangat Tidak Teratur
+1997,Jawa Barat,14.752,11.527,21.237,1.605,Sedang
+1997,Jawa Tengah,14.507,12.101,18.642,1.074,Sedang
+1997,DI Yogyakarta,14.994,13.144,16.399,0.731,Sedang
+1997,Jawa Timur,16.088,12.923,22.752,1.292,Tidak Teratur
+1998,Banten,9.167,8.508,10.782,0.375,Seragam
+1998,DKI Jakarta,9.828,9.018,11.403,0.487,Seragam
+1998,Jawa Barat,10.035,8.71,11.959,0.584,Sedang
+1998,Jawa Tengah,11.069,9.751,14.524,0.757,Sedang
+1998,DI Yogyakarta,13.027,12.073,14.925,0.679,Sedang
+1998,Jawa Timur,11.472,9.847,13.412,0.564,Sedang
+1999,Banten,11.41,10.24,12.94,0.473,Sedang
+1999,DKI Jakarta,13.081,11.447,16.586,1.118,Sedang
+1999,Jawa Barat,12.338,10.612,15.412,0.8,Sedang
+1999,Jawa Tengah,12.782,11.447,17.035,0.682,Sedang
+1999,DI Yogyakarta,13.728,13.226,14.563,0.317,Sedang
+1999,Jawa Timur,12.957,11.116,15.132,0.6,Sedang
+2000,Banten,10.407,9.511,11.503,0.362,Sedang
+2000,DKI Jakarta,11.559,10.197,14.84,0.92,Sedang
+2000,Jawa Barat,11.217,9.79,13.303,0.668,Sedang
+2000,Jawa Tengah,11.524,10.144,13.919,0.665,Sedang
+2000,DI Yogyakarta,12.891,12.229,13.696,0.329,Sedang
+2000,Jawa Timur,12.588,10.746,15.564,0.752,Sedang
+2001,Banten,10.334,9.654,11.373,0.329,Sedang
+2001,DKI Jakarta,11.396,10.368,14.134,0.774,Sedang
+2001,Jawa Barat,11.557,9.903,16.929,1.1,Sedang
+2001,Jawa Tengah,11.628,10.287,15.951,0.877,Sedang
+2001,DI Yogyakarta,11.736,11.391,12.505,0.257,Sedang
+2001,Jawa Timur,11.68,10.104,15.515,0.759,Sedang
+2002,Banten,11.288,10.11,12.912,0.579,Sedang
+2002,DKI Jakarta,15.065,12.178,19.692,1.74,Tidak Teratur
+2002,Jawa Barat,12.515,9.83,16.388,1.359,Sedang
+2002,Jawa Tengah,14.435,12.794,18.91,1.075,Sedang
+2002,DI Yogyakarta,15.871,15.071,16.762,0.401,Tidak Teratur
+2002,Jawa Timur,15.628,12.959,20.722,1.2,Tidak Teratur
+2003,Banten,12.089,11.078,13.645,0.472,Sedang
+2003,DKI Jakarta,13.012,12,14.947,0.655,Sedang
+2003,Jawa Barat,12.469,11.158,15.295,0.693,Sedang
+2003,Jawa Tengah,14.58,12.133,19.782,1.109,Sedang
+2003,DI Yogyakarta,15.579,14.94,16.417,0.383,Tidak Teratur
+2003,Jawa Timur,15.596,12.56,19.343,0.973,Tidak Teratur
+2004,Banten,10.681,9.67,12.01,0.466,Sedang
+2004,DKI Jakarta,12.918,10.959,15.902,1.271,Sedang
+2004,Jawa Barat,11.839,9.604,14.952,1.388,Sedang
+2004,Jawa Tengah,13.788,11.823,17.28,0.863,Sedang
+2004,DI Yogyakarta,15.345,14.856,16.296,0.332,Tidak Teratur
+2004,Jawa Timur,16.456,12.911,20.76,1.457,Tidak Teratur
+2005,Banten,9.224,8.684,10.141,0.236,Seragam
+2005,DKI Jakarta,11.351,9.669,14.451,1.049,Sedang
+2005,Jawa Barat,10.159,8.675,13.216,1.029,Sedang
+2005,Jawa Tengah,11.659,9.815,17.247,1.064,Sedang
+2005,DI Yogyakarta,12.617,11.947,13.322,0.278,Sedang
+2005,Jawa Timur,14.47,11.385,17.683,0.953,Sedang
+2006,Banten,12.851,11.333,14.375,0.797,Sedang
+2006,DKI Jakarta,15.946,13.119,20.087,1.596,Tidak Teratur
+2006,Jawa Barat,13.493,10.917,17.548,1.375,Sedang
+2006,Jawa Tengah,15.187,12.951,20.184,1.49,Tidak Teratur
+2006,DI Yogyakarta,15.799,15.005,16.623,0.408,Tidak Teratur
+2006,Jawa Timur,15.91,12.984,20.187,1.179,Tidak Teratur
+2007,Banten,14.342,11.781,17.274,1.46,Sedang
+2007,DKI Jakarta,13.769,12.389,16.13,0.94,Sedang
+2007,Jawa Barat,13.783,11.123,16.235,0.799,Sedang
+2007,Jawa Tengah,13.921,12.376,17.047,0.805,Sedang
+2007,DI Yogyakarta,15.232,14.077,15.988,0.491,Tidak Teratur
+2007,Jawa Timur,15.036,12.34,20.27,1.062,Tidak Teratur
+2008,Banten,12.182,10.694,14.368,0.883,Sedang
+2008,DKI Jakarta,14.824,11.887,19.638,2.07,Sedang
+2008,Jawa Barat,12.641,10.763,16.025,0.867,Sedang
+2008,Jawa Tengah,14.079,12.403,19.456,1.193,Sedang
+2008,DI Yogyakarta,15.769,15.032,16.534,0.356,Tidak Teratur
+2008,Jawa Timur,15.202,13.265,18.736,0.738,Tidak Teratur
+2009,Banten,10.728,9.723,12.006,0.583,Sedang
+2009,DKI Jakarta,13.332,10.74,17.84,1.629,Sedang
+2009,Jawa Barat,11.127,9.701,14.393,1.028,Sedang
+2009,Jawa Tengah,13.15,10.685,17.282,1.411,Sedang
+2009,DI Yogyakarta,14.096,13.153,14.963,0.414,Sedang
+2009,Jawa Timur,15.425,12.405,22.871,1.449,Tidak Teratur
+2010,Banten,9.132,8.804,9.695,0.165,Seragam
+2010,DKI Jakarta,9.68,8.898,11.813,0.601,Seragam
+2010,Jawa Barat,9.348,8.748,10.877,0.347,Seragam
+2010,Jawa Tengah,9.62,8.882,13.505,0.508,Seragam
+2010,DI Yogyakarta,10.14,9.566,10.62,0.294,Sedang
+2010,Jawa Timur,10.3,8.982,12.581,0.638,Sedang
+2011,Banten,11.077,9.725,12.122,0.583,Sedang
+2011,DKI Jakarta,12.003,10.463,14.704,1.015,Sedang
+2011,Jawa Barat,11.949,9.886,13.846,0.737,Sedang
+2011,Jawa Tengah,12.974,11.723,16.008,0.485,Sedang
+2011,DI Yogyakarta,13.386,13.061,13.998,0.228,Sedang
+2011,Jawa Timur,13.77,11.584,15.956,0.636,Sedang
+2012,Banten,12.224,10.984,13.324,0.486,Sedang
+2012,DKI Jakarta,12.487,11.586,14.903,0.687,Sedang
+2012,Jawa Barat,12.268,10.918,15.419,0.743,Sedang
+2012,Jawa Tengah,13.253,11.509,18.376,1.005,Sedang
+2012,DI Yogyakarta,13.505,12.98,14.351,0.322,Sedang
+2012,Jawa Timur,14.379,11.663,19.825,1.028,Sedang
+2013,Banten,11.063,9.235,13.644,1.096,Sedang
+2013,DKI Jakarta,13.958,11.131,18.22,1.697,Sedang
+2013,Jawa Barat,10.848,9.069,14.768,0.942,Sedang
+2013,Jawa Tengah,11.401,9.582,16.008,0.962,Sedang
+2013,DI Yogyakarta,12.225,11.536,13.566,0.485,Sedang
+2013,Jawa Timur,12.855,11.083,16.987,0.812,Sedang
+2014,Banten,10.808,9.542,13.52,0.795,Sedang
+2014,DKI Jakarta,16.37,12.762,21.68,2.168,Tidak Teratur
+2014,Jawa Barat,11.854,9.732,17.661,1.444,Sedang
+2014,Jawa Tengah,12.771,10.687,21.291,1.821,Sedang
+2014,DI Yogyakarta,12.974,12.284,13.902,0.366,Sedang
+2014,Jawa Timur,14.102,12.022,18.476,0.939,Sedang
+2015,Banten,12.924,11.439,16.457,1.027,Sedang
+2015,DKI Jakarta,17.56,14.257,22.244,2.003,Tidak Teratur
+2015,Jawa Barat,13.911,10.94,18.429,1.236,Sedang
+2015,Jawa Tengah,14.668,12.615,18.251,0.911,Sedang
+2015,DI Yogyakarta,15.28,14.401,15.943,0.384,Tidak Teratur
+2015,Jawa Timur,15.445,12.802,19.722,1.053,Tidak Teratur
+2016,Banten,10.005,8.947,11.071,0.401,Sedang
+2016,DKI Jakarta,9.951,9.351,11.194,0.449,Seragam
+2016,Jawa Barat,10.052,8.905,11.957,0.571,Sedang
+2016,Jawa Tengah,9.299,8.7,12.654,0.402,Seragam
+2016,DI Yogyakarta,9.229,9.054,9.487,0.111,Seragam
+2016,Jawa Timur,10.074,9.058,12.284,0.659,Sedang
+2017,Banten,9.573,8.821,10.254,0.28,Seragam
+2017,DKI Jakarta,11.223,9.7,13.676,0.977,Sedang
+2017,Jawa Barat,11.107,9.268,13.83,0.801,Sedang
+2017,Jawa Tengah,12.205,10.391,15.893,0.707,Sedang
+2017,DI Yogyakarta,12.659,12.147,13.088,0.255,Sedang
+2017,Jawa Timur,12.874,10.759,14.694,0.573,Sedang
+2018,Banten,11.457,10.287,12.435,0.372,Sedang
+2018,DKI Jakarta,13.825,12.142,17.633,1.055,Sedang
+2018,Jawa Barat,13.199,10.392,16.654,1.206,Sedang
+2018,Jawa Tengah,14.433,12.329,17.755,0.869,Sedang
+2018,DI Yogyakarta,15.028,14.124,15.863,0.48,Tidak Teratur
+2018,Jawa Timur,16.293,13.625,23.298,1.516,Tidak Teratur
+2019,Banten,13.088,11.308,14.827,0.961,Sedang
+2019,DKI Jakarta,15.604,13.455,18.841,1.338,Tidak Teratur
+2019,Jawa Barat,14.454,11.413,17.807,1.435,Sedang
+2019,Jawa Tengah,16.246,13.84,22.503,1.497,Tidak Teratur
+2019,DI Yogyakarta,17.014,16.195,17.761,0.41,Tidak Teratur
+2019,Jawa Timur,17.63,14.567,24.067,1.674,Tidak Teratur
+2020,Banten,9.417,8.743,10.737,0.334,Seragam
+2020,DKI Jakarta,12.002,9.85,14.968,1.322,Sedang
+2020,Jawa Barat,10.456,9.134,12.974,0.754,Sedang
+2020,Jawa Tengah,11.964,10.731,16.152,0.762,Sedang
+2020,DI Yogyakarta,12.982,12.276,13.509,0.297,Sedang
+2020,Jawa Timur,12.821,10.313,15.001,0.829,Sedang
+2021,Banten,9.987,9.099,11.619,0.478,Seragam
+2021,DKI Jakarta,11.875,10.212,14.905,1.031,Sedang
+2021,Jawa Barat,11.259,9.437,13.674,0.91,Sedang
+2021,Jawa Tengah,11.784,9.788,17.706,1.324,Sedang
+2021,DI Yogyakarta,12.383,11.912,13.153,0.348,Sedang
+2021,Jawa Timur,13.575,11.282,16.827,0.897,Sedang
+2022,Banten,9.366,8.731,10.8,0.335,Seragam
+2022,DKI Jakarta,9.554,9.053,11.005,0.426,Seragam
+2022,Jawa Barat,9.836,8.889,11.998,0.395,Seragam
+2022,Jawa Tengah,10.081,9.06,12.905,0.538,Sedang
+2022,DI Yogyakarta,10.357,10.162,10.649,0.109,Sedang
+2022,Jawa Timur,11.181,9.924,13.768,0.445,Sedang
+2023,Banten,11.813,10.54,12.911,0.362,Sedang
+2023,DKI Jakarta,14.342,12.285,18.176,1.391,Sedang
+2023,Jawa Barat,12.787,10.257,16.984,1.084,Sedang
+2023,Jawa Tengah,13.955,11.656,21.505,1.567,Sedang
+2023,DI Yogyakarta,14.358,13.769,15.597,0.478,Sedang
+2023,Jawa Timur,16.56,12.973,24.262,1.706,Tidak Teratur
+2024,Banten,11.557,9.721,14.272,1.054,Sedang
+2024,DKI Jakarta,11.737,10.567,13.95,0.705,Sedang
+2024,Jawa Barat,12.176,10.165,14.2,0.679,Sedang
+2024,Jawa Tengah,12.575,10.924,16.354,0.807,Sedang
+2024,DI Yogyakarta,13.25,12.964,13.518,0.167,Sedang
+2024,Jawa Timur,14.981,12.344,18.535,1.224,Sedang
+2025,Banten,9.006,8.712,9.854,0.139,Seragam
+2025,DKI Jakarta,9.672,8.725,11.464,0.679,Seragam
+2025,Jawa Barat,9.524,8.577,12.036,0.693,Seragam
+2025,Jawa Tengah,10.224,9.208,13.678,0.638,Sedang
+2025,DI Yogyakarta,11.583,11.024,11.989,0.263,Sedang
+2025,Jawa Timur,11.72,9.774,14.994,0.816,Sedang
