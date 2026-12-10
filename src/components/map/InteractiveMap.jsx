@@ -350,6 +350,7 @@ export default function InteractiveMap({
         attribution={pakaiEsri ? ATRIBUSI_ESRI : ATRIBUSI_CARTO}
         className="basemap-blue-tint"
         subdomains={pakaiEsri ? '' : 'abcd'}
+        detectRetina={!pakaiEsri}
         maxZoom={pakaiEsri ? 16 : 19}
       />
       {/* Pane batas di atas overlay raster (400) agar garis provinsi tetap terlihat */}

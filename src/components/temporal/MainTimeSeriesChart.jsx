@@ -3,8 +3,9 @@ import {
   ResponsiveContainer, ComposedChart, Area, Line, XAxis, YAxis, Tooltip,
   CartesianGrid, ReferenceLine, ReferenceArea, ReferenceDot,
 } from 'recharts';
-import { Map as MapIcon, Waves } from 'lucide-react';
+import { Map as MapIcon, Waves, Siren } from 'lucide-react';
 import { EL_NINO_YEARS, LA_NINA_YEARS, statusEnso } from '../../data/ensoYears';
+import { KEJADIAN_BENCANA, JENIS_BENCANA } from '../../data/disasterEvents';
 import { kategoriPCI, fmtPCI, regresiLinear } from '../../utils/pciHelper';
 
 function TooltipUtama({ active, payload }) {
@@ -12,6 +13,7 @@ function TooltipUtama({ active, payload }) {
   const r = payload[0].payload;
   const kat = kategoriPCI(r.pci_mean);
   const enso = statusEnso(r.year);
+  const kejadian = KEJADIAN_BENCANA.filter((e) => e.year === r.year);
   return (
     <div className="rounded-xl border border-ocean/60 bg-abyss/95 px-3.5 py-2.5 text-xs shadow-card backdrop-blur-md">
       <div className="flex items-center justify-between gap-4">
@@ -27,6 +29,11 @@ function TooltipUtama({ active, payload }) {
         <span>max <span className="text-ice">{fmtPCI(r.pci_max)}</span></span>
       </div>
       <p className="mt-1.5 font-semibold" style={{ color: kat?.color }}>{kat?.label}</p>
+      {kejadian.map((e) => (
+        <p key={e.judul} className="mt-1 text-[10px] font-semibold" style={{ color: JENIS_BENCANA[e.jenis].color }}>
+          {JENIS_BENCANA[e.jenis].label} · {e.judul}
+        </p>
+      ))}
       <p className="mt-1 text-[9px] uppercase tracking-wider text-steel">klik untuk set tahun aktif</p>
     </div>
   );
@@ -36,6 +43,7 @@ function TooltipUtama({ active, payload }) {
 // + garis rata-rata & tren regresi linear (gaya ui.Chart GEE: y = bx + a, R²)
 export default function MainTimeSeriesChart({ jawaSeries, year, setYear, go, containerRef }) {
   const [tampilEnso, setTampilEnso] = useState(true);
+  const [tampilBencana, setTampilBencana] = useState(true);
 
   const data = useMemo(() => jawaSeries, [jawaSeries]);
   const barisAktif = useMemo(() => jawaSeries.find((r) => r.year === year), [jawaSeries, year]);
@@ -44,6 +52,12 @@ export default function MainTimeSeriesChart({ jawaSeries, year, setYear, go, con
     () => data.map((r) => ({ ...r, tren: reg.intercept + reg.slope * r.year })),
     [data, reg]
   );
+  const bencanaBertitik = useMemo(() => {
+    const perTahun = new Map(jawaSeries.map((r) => [r.year, r]));
+    return KEJADIAN_BENCANA.map((e) => ({ ...e, pci: perTahun.get(e.year)?.pci_mean })).filter(
+      (e) => e.pci != null
+    );
+  }, [jawaSeries]);
 
   return (
     <div className="glass-card p-5" ref={containerRef}>
@@ -71,6 +85,23 @@ export default function MainTimeSeriesChart({ jawaSeries, year, setYear, go, con
             >
               <span
                 className={`absolute top-0.5 h-4 w-4 rounded-full bg-abyss transition-all ${tampilEnso ? 'left-[18px]' : 'left-0.5'}`}
+              />
+            </span>
+          </button>
+          {/* Sakelar penanda tahun bencana hidrometeorologi */}
+          <button
+            onClick={() => setTampilBencana((v) => !v)}
+            className="flex items-center gap-2 text-xs font-semibold text-sky transition-colors hover:text-ice"
+            role="switch"
+            aria-checked={tampilBencana}
+          >
+            <Siren className="h-4 w-4" />
+            Penanda Bencana
+            <span
+              className={`relative h-5 w-9 rounded-full transition-colors ${tampilBencana ? 'bg-ice' : 'bg-ocean/60'}`}
+            >
+              <span
+                className={`absolute top-0.5 h-4 w-4 rounded-full bg-abyss transition-all ${tampilBencana ? 'left-[18px]' : 'left-0.5'}`}
               />
             </span>
           </button>
@@ -162,6 +193,19 @@ export default function MainTimeSeriesChart({ jawaSeries, year, setYear, go, con
               dot={{ r: 1.8, fill: '#80aad3', strokeWidth: 0 }}
               activeDot={{ r: 4.5, fill: '#c0e6fd', stroke: '#000f22', strokeWidth: 1.5 }}
             />
+            {/* Penanda tahun bencana hidrometeorologi (warna sesuai jenis) */}
+            {tampilBencana && bencanaBertitik.map((e) => (
+              <ReferenceDot
+                key={`bencana-${e.year}-${e.jenis}`}
+                x={e.year}
+                y={e.pci}
+                r={4}
+                fill={JENIS_BENCANA[e.jenis].color}
+                stroke="#000f22"
+                strokeWidth={1.5}
+                isFront
+              />
+            ))}
             {/* Penanda tahun aktif global */}
             {barisAktif && (
               <ReferenceDot
@@ -198,6 +242,12 @@ export default function MainTimeSeriesChart({ jawaSeries, year, setYear, go, con
         </span>
         <span className="flex items-center gap-1.5">
           <span className="h-2.5 w-2.5 rounded-sm bg-[#38bdf8]/30 ring-1 ring-[#38bdf8]/50" /> La Niña kuat
+        </span>
+        <span className="flex items-center gap-1.5">
+          <span className="h-2.5 w-2.5 rounded-full bg-[#fc8d59]" /> tahun kekeringan
+        </span>
+        <span className="flex items-center gap-1.5">
+          <span className="h-2.5 w-2.5 rounded-full bg-[#38bdf8]" /> tahun banjir
         </span>
         <span className="flex items-center gap-1.5">
           <span className="inline-block h-0.5 w-5 bg-[#fc8d59]" style={{ backgroundImage: 'repeating-linear-gradient(90deg,#fc8d59 0 5px,transparent 5px 8px)' }} /> tren linear

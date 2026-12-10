@@ -1,11 +1,12 @@
 import { useMemo } from 'react';
 import { Lightbulb } from 'lucide-react';
 import ImpactCards from '../components/impact/ImpactCards';
+import DisasterLinkSection from '../components/impact/DisasterLinkSection';
 import TeamProfileSection from '../components/impact/TeamProfileSection';
 import { fmtPCI } from '../utils/pciHelper';
 import { EL_NINO_YEARS, LA_NINA_YEARS } from '../data/ensoYears';
 
-export default function ImplikasiPage({ data, jawaStats45, summaryByProv }) {
+export default function ImplikasiPage({ data, jawaStats45, summaryByProv, setYear, go }) {
   // Ringkasan temuan utama — dihitung langsung dari dataset aktif (mudah diedit)
   const temuan = useMemo(() => {
     const rows = data.jawaSeries;
@@ -53,6 +54,16 @@ export default function ImplikasiPage({ data, jawaStats45, summaryByProv }) {
           3 Dampak Praktis di Pulau Jawa
         </h2>
         <ImpactCards />
+      </section>
+
+      <section className="animate-fade-up" style={{ animationDelay: '0.08s' }}>
+        <DisasterLinkSection
+          jawaSeries={data.jawaSeries}
+          onLihatTahun={(y) => {
+            setYear(y);
+            go('peta');
+          }}
+        />
       </section>
 
       <section className="glass-card relative overflow-hidden p-6">
